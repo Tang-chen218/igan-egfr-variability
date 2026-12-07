@@ -1,0 +1,8 @@
+*.csv
+*.rds
+*.rda
+*.xlsx
+*.sas7bdat
+*.dta
+data/
+output/
